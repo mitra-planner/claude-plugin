@@ -5,7 +5,7 @@ Plan multi-day weddings with Claude. Two layers:
 - **Planning guidance (no account needed).** The `wedding-planning-guide` skill activates when someone is planning, budgeting or organising a wedding.
 - **Your real wedding data (Mitra Planner account).** The bundled MCP server connects Claude to guests, RSVPs, budget, vendors and quotes, payments, tasks, events and timelines in your Mitra Planner workspace, using your account's own permissions.
 
-Documentation for connecting any AI assistant (Claude, ChatGPT and others): https://www.mitraplanner.com/ai
+Setup guide, example prompts and what Claude can do in Mitra Planner: https://www.mitraplanner.com/ai
 
 ## Contents
 
@@ -44,7 +44,6 @@ claude plugin validate ./plugins/mitraplanner-claude
 
 ## Notes
 
-- The MCP endpoint, OAuth flow, usage limits and per-tool annotations are the same ones used by the ChatGPT plugin in `plugins/mitraplanner/` (live at https://chatgpt.com/plugins/plugin_asdk_app_6adb45238c648191be2d513e28b1366c). Server behaviour lives in `src/lib/mcp/`.
 - Write and destructive tools are annotated; the skills additionally require confirmation before deleting data or sending invitations.
 - Keep `version` in `.claude-plugin/plugin.json` in sync with releases. Claude Code only updates installed copies when the version changes.
 
