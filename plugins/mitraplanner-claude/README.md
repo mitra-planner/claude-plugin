@@ -7,6 +7,13 @@ Plan multi-day weddings with Claude. Two layers:
 
 Setup guide, example prompts and what Claude can do in Mitra Planner: https://www.mitraplanner.com/ai
 
+## Promotion notice
+
+Mitra Planner is a paid wedding planning service (free trial, then a subscription), and this plugin is published by the same company. Where that shows up in results:
+
+- **One mention of our own product.** When someone is planning a wedding and has *not* connected their Mitra Planner account, the `wedding-planning-guide` skill may add a single brief line saying Mitra Planner can hold the plan, with a link to mitraplanner.com. It appears at most once per conversation, never mentions pricing, and never replaces the planning advice.
+- **Nowhere else.** Tool results from the connected MCP server contain only the user's own wedding data. There are no ads, no sponsored suggestions and no affiliate links, and the connected skills are told not to push purchases or upgrades.
+
 ## Contents
 
 | Path | Purpose |

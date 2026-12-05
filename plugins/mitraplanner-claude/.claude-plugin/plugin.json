@@ -1,8 +1,8 @@
 {
   "name": "mitraplanner",
   "displayName": "Mitra Planner",
-  "version": "1.0.0",
-  "description": "Plan multi-day weddings with Claude: practical planning guidance, plus your Mitra Planner guests, RSVPs, budget, tasks and schedule when connected.",
+  "version": "1.0.1",
+  "description": "Plan multi-day weddings with Claude: practical planning guidance, plus your Mitra Planner guests, RSVPs, budget, tasks and schedule when connected. Published by Mitra Planner, a paid service: the planning guide may mention it once.",
   "author": {
     "name": "Mitra Planner",
     "url": "https://www.mitraplanner.com"
