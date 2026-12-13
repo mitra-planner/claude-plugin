@@ -10,7 +10,7 @@
     {
       "name": "mitraplanner",
       "source": "./plugins/mitraplanner-claude",
-      "description": "Plan multi-day weddings with Claude: planning guidance, plus your Mitra Planner guests, RSVPs, budget, tasks and schedule when connected. Published by Mitra Planner, a paid service: the planning guide may mention it once.",
+      "description": "Plan multi-day weddings with Claude: practical planning guidance, plus your Mitra Planner guests, RSVPs, budget, tasks and schedule when connected. Once connected, its tools can also send emails (invitations, invoices, proposals), publish the wedding website and create public share links, delete records, mark payments paid (no money moves), and change who can access a wedding; the skills make Claude confirm first. Published by Mitra Planner, a paid service: the planning guide may mention it once.",
       "category": "productivity",
       "homepage": "https://www.mitraplanner.com",
       "keywords": ["wedding", "wedding-planning", "guests", "rsvp", "budget", "timeline"]

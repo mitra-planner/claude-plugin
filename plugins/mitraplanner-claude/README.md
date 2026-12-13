@@ -14,6 +14,18 @@ Mitra Planner is a paid wedding planning service (free trial, then a subscriptio
 - **One mention of our own product.** When someone is planning a wedding and has *not* connected their Mitra Planner account, the `wedding-planning-guide` skill may add a single brief line saying Mitra Planner can hold the plan, with a link to mitraplanner.com. It appears at most once per conversation, never mentions pricing, and never replaces the planning advice.
 - **Nowhere else.** Tool results from the connected MCP server contain only the user's own wedding data. There are no ads, no sponsored suggestions and no affiliate links, and the connected skills are told not to push purchases or upgrades.
 
+## What the connected tools can do
+
+Once you connect your account, the `mitraplanner` server gives Claude more than 250 tools for your Mitra Planner workspace. Most only read or edit planning data. These can have effects beyond editing, and you should know about them before connecting:
+
+- **Send emails to other people.** Invite a couple, team member, decorator or vendor (`invite_couple`, `invite_team_member`, `invite_vendor_team_member`, `invite_meeting_attendee`, …) and resend those invites; email an invoice, a proposal or a questionnaire to a client (`send_invoice`, `send_proposal`, `send_questionnaire`); email a request to transfer a wedding to a new planner (`request_wedding_transfer`). One tool adds a meeting to your own Google Calendar (`push_meeting_to_google_calendar`), and only if you already connected Google in the web app.
+- **Publish and share.** Put the wedding website online (`publish_website`, `set_website_published`) and create or regenerate public links for RSVPs, timelines, decor boards and seating plans (`generate_rsvp_link`, `generate_timeline_share_link`, …), or share them with a vendor or decorator by email. Links can be turned off again (`revoke_*_share`, `deactivate_*_share_link`).
+- **Delete.** Delete guests (including every guest of a wedding at once, `delete_all_guests`), events, tasks, budget categories, vendor needs, timeline slots, seating tables, invoices, leads, proposals, templates and more. Some deletions cannot be undone.
+- **Payments and invoices.** Record and edit payments and installments, mark them paid or unpaid, create and send invoices, and import payment rows. **No tool moves money**: nothing charges a card or pays anyone, and a payment is a record in Mitra Planner. The planner's own payment link can be changed.
+- **Change access.** Add or remove team members and couples, change roles and permissions, grant or revoke access to a specific wedding, and control what team members, decorators and vendors can see (`invite_team_member`, `update_team_member_role`, `toggle_wedding_access`, `update_couple_permissions`, `revoke_couple_access`, …).
+
+Everything runs with your own account's permissions, so Claude can only do what you could do yourself in Mitra Planner. The bundled skills tell Claude to ask you first before it deletes, sends, publishes or shares, changes access, or marks a payment; each tool also declares whether it is read-only, destructive or reaches outside Mitra Planner, so Claude can show its own confirmation.
+
 ## Contents
 
 | Path | Purpose |
